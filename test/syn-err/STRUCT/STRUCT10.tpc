@@ -1,0 +1,13 @@
+struct inner {
+    int x;
+};
+
+struct outer {
+    struct inner2 {
+        int y;
+    };
+};
+
+int main(void) {
+    return 0;
+}

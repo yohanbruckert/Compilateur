@@ -1,0 +1,14 @@
+struct nested_inner {
+    int value;
+};
+
+struct nested_outer {
+    struct nested_inner inner;
+};
+
+struct nested_outer obj;
+
+int main(void) {
+    obj.inner.value = 42;
+    return obj.inner.value;
+}

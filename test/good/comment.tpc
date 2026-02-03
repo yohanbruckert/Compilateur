@@ -1,0 +1,10 @@
+// this is a one line comment
+
+int main(void) {
+    // this is a one line comment
+    return 0;
+}
+
+/*
+this is a multiple lines comment
+*/

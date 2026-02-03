@@ -1,0 +1,6 @@
+int main(void) {
+    struct aircraft {
+        int h;
+    } a;
+    return 0;
+}

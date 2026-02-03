@@ -1,0 +1,32 @@
+struct aircraft {
+    int height, width;
+};
+
+struct my_plane {
+    int weight;
+    int max_speed;
+};
+
+struct my_shuttle {
+    int passengers_max;
+    int size;
+};
+
+struct my_satellite {
+    int id;
+    int x, y, z;
+};
+
+int a;
+
+int test1(int a, int b) {
+    struct struct_test {
+        int alpha;
+        int beta;
+    };
+    return (a * b) + a + b + (a / a) + (b % b);
+}
+
+int main(void) {
+    
+}

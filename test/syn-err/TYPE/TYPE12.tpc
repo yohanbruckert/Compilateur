@@ -1,0 +1,4 @@
+int main(void) {
+    CHAR c;
+    return 0;
+}

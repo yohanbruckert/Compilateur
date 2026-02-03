@@ -1,0 +1,8 @@
+int test(int x) {
+    return x;
+}
+
+int main(void) {
+    test(5);
+    return 0;
+}

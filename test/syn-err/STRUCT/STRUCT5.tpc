@@ -1,0 +1,7 @@
+struct aircraft {
+    int height;
+} plane;
+
+int main(void) {
+    return 0;
+}

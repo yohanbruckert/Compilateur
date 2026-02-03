@@ -1,0 +1,12 @@
+struct point {
+    int x;
+    int y;
+};
+
+struct point p;
+
+int main(void) {
+    p.x = 10;
+    p.y = 20;
+    return p.x + p.y;
+}

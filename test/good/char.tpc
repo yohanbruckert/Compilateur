@@ -1,0 +1,8 @@
+int main(void) {
+    char str1;
+    char str2;
+
+    str1 = 'a';
+    str2 = ' ';
+    return 0;
+}

@@ -1,0 +1,8 @@
+void nothing(void) {
+    return;
+}
+
+int main(void) {
+    nothing();
+    return 0;
+}

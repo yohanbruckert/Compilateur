@@ -1,0 +1,10 @@
+struct aircraft {
+    struct engine {
+        int power;
+    };
+    int height;
+};
+
+int main(void) {
+    return 0;
+}

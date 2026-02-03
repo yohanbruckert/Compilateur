@@ -1,0 +1,6 @@
+int global_var;
+
+int main(void) {
+    global_var = 100;
+    return global_var;
+}
