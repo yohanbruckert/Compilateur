@@ -3,6 +3,11 @@
 #ifndef TREE_H
 #define TREE_H
 
+#include <stdbool.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
 typedef enum {
   PROG,
   DECL_VARS,
